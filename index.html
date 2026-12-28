@@ -48,6 +48,13 @@
     .eyebrow { color: #e7c49e; letter-spacing: .24em; font-size: .78rem; font-weight: 700; }
     h1 { margin: 14px 0 10px; font-size: clamp(2.6rem, 8vw, 5.2rem); letter-spacing: .08em; line-height: 1.15; }
     .hero p { max-width: 560px; color: #f0dfca; line-height: 1.9; font-size: 1.05rem; margin: 0; }
+    .profile-photo {
+      position: absolute; right: 7%; top: 50%; transform: translateY(-50%);
+      width: clamp(120px, 19vw, 190px); aspect-ratio: 1;
+      object-fit: cover; object-position: center;
+      border-radius: 50%; border: 6px solid rgba(246,237,223,.88);
+      box-shadow: 0 10px 28px rgba(30, 17, 10, .38);
+    }
     .hero-mark {
       position: absolute; right: 7%; top: 18%; width: 150px; height: 150px;
       border: 1px solid rgba(246,237,223,.28); border-radius: 50%;
@@ -82,8 +89,12 @@
     footer { text-align: center; color: #563a29; font-size: .82rem; padding: 25px 0 0; }
     @media (max-width: 650px) {
       .content { grid-template-columns: 1fr; }
-      .hero-mark { width: 90px; height: 90px; right: 7%; top: 12%; font-size: 2.8rem; opacity: .65; }
-      .hero { padding-right: 28px; }
+      .profile-photo {
+        width: 92px; right: 22px; top: 28px; transform: none;
+        border-width: 3px;
+      }
+      .hero-mark { display: none; }
+      .hero { padding-right: 125px; min-height: 190px; }
       .card { padding: 24px; }
       .topbar { font-size: .76rem; }
     }
@@ -97,7 +108,7 @@
     </nav>
 
     <section class="wood-panel hero" id="about">
-      <div class="hero-mark" aria-hidden="true">木</div>
+      <img class="profile-photo" src="./帥哥.jpg" alt="盧天俜的個人頭像">
       <div class="eyebrow">HELLO, NICE TO MEET YOU</div>
       <h1>盧天俜</h1>
       <p>嗨！我是盧天俜。運動讓生活充滿活力，也讓我享受挑戰與團隊合作。歡迎來到我的個人介紹頁！</p>
